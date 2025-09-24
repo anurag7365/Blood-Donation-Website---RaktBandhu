@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>DONATE NOW!!</title>
+    <link rel="shortcut icon" href="assets/images/WhatsApp Image 2024-03-01 at 13.55.45.jpeg" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/images/fav.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css?family=Merriweather&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/images/fav.jpg">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/fontawsom-all.min.css">
+    <link rel="stylesheet" href="assets/plugins/grid-gallery/css/grid-gallery.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    <style>
+        .search {
+            max-width: 100%;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: initial;
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        button {
+            padding: 10px;
+            background-color: #af684c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        button img {
+            width: 20px;
+            height: 20px;
+        }
+        .result-block {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            background-color: #e3f2fd;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .result-block h3 {
+            margin: 0;
+        }
+        
+        .donate-button {
+            padding: 10px 20px;
+            background-color: #af4f4ca1;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            align-self: flex-end;
+        }
+        
+        .donate-button:hover {
+            background-color: #45a049;
+        }
+        /* Styles for search results */
+.search-results {
+    margin-top: 20px;
+}
+
+.result-block {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.result-block h3 {
+    margin-top: 0;
+}
+
+/* Styles for location details block */
+.location-details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.location-address, .phone-number {
+    flex-basis: calc(50% - 5px); /* Set width for each block */
+}
+
+/* Media query for responsiveness */
+@media (max-width: 768px) {
+    .location-details {
+        flex-direction: column;
+    }
+
+    .location-address, .phone-number {
+        flex-basis: auto; /* Reset width for responsiveness */
+    }
+}
+
+    </style>
+</head>
+
+<body >
+    
+        <header class="continer-fluid ">
+            <div class="header-top">
+                <div class="container">
+                    <div class="row col-det">
+                       
+                    </div>
+                </div>
+            </div>
+            <div id="menu-jk" class="header-bottom">
+                <div class="container">
+                    <div class="row nav-row">
+                        <div class="col-md-3 logo">
+                            <img src="assets/images/Raktabandhu logo2.jpeg" alt="">
+                        </div>
+                        <div class="col-md-9 nav-col">
+                            <nav class="navbar navbar-expand-lg navbar-light">
+
+                                <button
+                                    class="navbar-toggler"
+                                    type="button"
+                                    data-toggle="collapse"
+                                    data-target="#navbarNav"
+                                    aria-controls="navbarNav"
+                                    aria-expanded="false"
+                                    aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse" id="navbarNav">
+                                    <ul class="navbar-nav">
+                                        <li class="nav-item active">
+                                            <a class="nav-link" href="index.html">Home
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="about.html">About Us</a>
+                                        </li>
+                                       
+                                        
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="blog.html">Blog</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="contact.html">Contact US</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="search">
+                <h1><strong>Search Blood Donation campaign near You</strong></h1>
+                <form id="search-form">
+                    <div class="form-group">
+                        <select id="country" name="country">
+                            <option value="" disabled selected>Select Country</option>
+                            <option value="Country 1">India</option>
+                            
+                            <!-- Add more countries as needed -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select id="state" name="state">
+                            <option value="" disabled selected>Select State</option>
+                            <option value="State 1">Maharashtra </option>
+                            
+                            <!-- Add more states as needed -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select id="district" name="district">
+                            <option value="" disabled selected>Select District</option>
+                            
+                            <option value="District 2">Pune</option>
+                            
+                            <!-- Add more districts as needed -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select id="taluka" name="taluka">
+                            <option value="" disabled selected>Select Taluka</option>
+                            <option value="Taluka 1">Pune</option>
+                            
+                            <!-- Add more talukas as needed -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select id="city" name="city">
+                            <option value="" disabled selected>Select City</option>
+                            
+                            <option value="City 2">Pune</option>
+                            
+                            <!-- Add more cities as needed -->
+                        </select>
+                    </div>
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+            <div id="search-results" class="">
+                <!-- This div will display search results -->
+            </div>
+        </header>
+        <script>
+            // JavaScript code for searching and displaying results
+document.getElementById('search-form').addEventListener('submit', function(event) {
+    event.preventDefault(); // Prevent form submission
+
+    // Get selected values and perform search
+    var searchResults = simulateSearch(); // Simulate search function call
+    
+    // Display search results
+    displaySearchResults(searchResults);
+});
+
+
+// Function to simulate fetching search results
+function simulateSearch() {
+    // Simulated search results data
+    return [
+        { 
+            name: 'Blood Donation Campaign 1', 
+            location: 'Lohegaon, Pune', 
+            address: 'Ajeenkya D Y Patil School of Engineering, Lohegaon, Pune', 
+            phoneNumber: '123-456-7890'
+        },
+        { 
+                        name: 'Blood Donation Campaign  1', 
+                        location: 'Lohegaon , Pune', 
+                        address: 'Ajeenkya D Y Patil School of Engineering,Lohegaon,Pune', 
+                        phoneNumber: '123-456-7890'
+
+                    },
+                    { 
+                        name: 'Blood Donation Campaign 2', 
+                        location: 'Lohegaon,Pune', 
+                        address: 'ADYPU,near dental building,lohegaon , Pune', 
+                        phoneNumber: '987-654-3210'
+                    },
+                    { 
+                        name: 'Lokmanya Medical Foundation Blood bank', 
+                        location: 'Chinchwad , Pune', 
+                        address: 'chinchwad , pune', 
+                        phoneNumber: '123-456-7890'
+
+                    },
+                    { 
+                        name: 'Janklyan Rakta Kendra Pune', 
+                        location: 'Sukravar peth , Pune', 
+                        address: '1003,Shukrawar Peth,Swargate - Saras Baugh Road, Near.Natraj Hotel, Pune - 411 002', 
+                        phoneNumber: '123-456-7890'
+
+                    },
+                    { 
+                        name: 'Garware Blood Bank', 
+                        location: 'Talegaon Dhabhade, Pune', 
+                        address: 'Talegaon General Hospital & Convent House, Talegaon Dhabhade Dist- Pune-410507', 
+                        phoneNumber: '123-456-7890'
+
+                    },
+                    { 
+                        name: 'Bharathi Hospital Blood bank', 
+                        location: 'Dhankawadi, Pune', 
+                        address: '1st Floor of Bharati Hospital, Bharati Vidyapeeth S.No.28, Dhankawadi Campus,Pune-Satara Road Dhankawadi, Pune.', 
+                        phoneNumber: '123-456-7890'
+
+                    }
+        
+        // Add more simulated search results as needed
+    ];
+}
+
+function displaySearchResults(results) {
+    var resultsContainer = document.getElementById('search-results');
+    resultsContainer.innerHTML = ''; // Clear previous results
+
+    if (results.length === 0) {
+        resultsContainer.innerHTML = '<p>No blood donation camps found for the selected location.</p>';
+        return;
+    }
+
+    results.forEach(function(result) {
+        var block = document.createElement('div');
+        block.classList.add('result-block');
+        block.innerHTML = '<h3>' + result.name + '</h3>' +
+                          '<div class="location-details">' +
+                          '<div class="location-address"><strong>Location:</strong> ' + result.location + '</div>' +
+                          '<div class="phone-number"><strong>Phone Number:</strong> ' + result.phoneNumber + '</div>' +
+                          '</div>' +
+                          '<p><strong>Address:</strong> ' + result.address + '</p>' +
+                          '<button class="donate-button" onclick="redirectToDonationPage()">Donate</button>';
+
+        resultsContainer.appendChild(block);
+    });
+}
+
+// Function to redirect to donation page
+function redirectToDonationPage() {
+    // Redirect to the donation page
+    window.location.href = 'donation.html'; // Replace 'donation_page.html' with the URL of your donation page
+}
+
+</script>
+
+    
+           
+  
+ 
